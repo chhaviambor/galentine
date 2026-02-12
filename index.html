@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Diya 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEART CONTAINER -->
+    <div class="hearts-container"></div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bg-music" src="music.mp3" loop></audio>
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+        <h1>Will you be my Galentine? 💕</h1>
+        <p>Because life is better with my babygurl 💖✨</p>
+        <button class="main-btn" onclick="goToPage(2)">Start Here 💌</button>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2">
+        <h1>Why I love our friendship...</h1>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Chaotic Laughs 😂</h3>
+                <p>Those temporary characters give us permanent gossip and laughter.</p>
+            </div>
+
+            <div class="card">
+                <h3>Late Night Talks 🎀</h3>
+                <p>Those late night rants and tea spilling sessions that sometimes end up with deep conversations.</p>
+            </div>
+
+            <div class="card">
+                <h3>My Love 🌸</h3>
+                <p>Nobody can love you as much as I can and you know you've found the one when they can beat me in loving you.</p>
+            </div>
+
+            <div class="card">
+                <h3>Always Cheering 🎉</h3>
+                <p>Nobody can do it better than me remember that babygurl.</p>
+            </div>
+            <div class="card">
+                <h3>Safe Place 🫶</h3>
+                <p>No matter how messy life gets, you are my safest space — the one person I can be completely unfiltered, dramatic, emotional, and still feel understood.</p>
+            </div>
+
+            <div class="card">
+                <h3>Our Little World 🌷</h3>
+                <p>From our inside jokes to random voice notes at 2AM, we’ve built our own tiny universe — and honestly, I never want to live in a world where you’re not in it.</p>
+            </div>
+        </div>
+        <button class="lavender-btn" onclick="goToPage(3)">One more thing…</button>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page3">
+        <h1>So… will you be my Galentine? 💕</h1>
+
+        <div class="button-row">
+            <button class="yes-btn" onclick="goToPage(4)">YES, obviously! 💖</button>
+            <button class="no-btn" id="noBtn">No 😏</button>
+        </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page" id="page4">
+        <h1 class="yay">YAY! 🎉</h1>
+        <h2>Galentine’s Date Confirmed</h2>
+        <p><strong>When:</strong> Whenever you want my cutieee</p>
+        <p><strong>Where:</strong> Our favorite spot</p>
+        <p>I like me better when I'm with you 💖</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
